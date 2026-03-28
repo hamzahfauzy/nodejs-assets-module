@@ -1,7 +1,7 @@
 const appUrl = process.env.APP_URL
 export default {
     title: "Assets",
-    path: "assets",
+    path: "assets/lists",
     permission: "assets.list",
 
     content: {

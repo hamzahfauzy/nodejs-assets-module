@@ -3,19 +3,19 @@ export default {
         label: "Assets",
         icon: "box",
         permissions: ["assets.list",'asset_movements.list'],
-        activeState:['/assets','/asset-movements'],
+        activeState:['/assets/lists','/assets/movements'],
         children: {
             list: {
                 label: 'Lists',
-                route: '/assets',
+                route: '/assets/lists',
                 permission: "assets.list",
-                activeState:['/assets'],
+                activeState:['/assets/lists'],
             },
             movements: {
                 label: 'Movements',
-                route: '/asset-movements',
+                route: '/assets/movements',
                 permission: "asset_movements.list",
-                activeState:['/asset-movements'],
+                activeState:['/assets/movements'],
             },
         }
     },

@@ -1,7 +1,7 @@
 const appUrl = process.env.APP_URL
 export default {
     title: "Asset Movements",
-    path: "asset-movements",
+    path: "assets/movements",
     permission: "asset_movements.list",
 
     content: {
